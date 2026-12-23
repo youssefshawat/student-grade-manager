@@ -1,5 +1,7 @@
 # Student Grade Manager 🎓
 
+[![Tests](https://github.com/youssefshawat/student-grade-manager/actions/workflows/tests.yml/badge.svg)](https://github.com/youssefshawat/student-grade-manager/actions/workflows/tests.yml)
+
 A Java console project for managing students and their subject grades:
 averages, GPA, letter grades, class ranking, per-subject averages, and
 CSV export. No external libraries — plain Java 17+.
